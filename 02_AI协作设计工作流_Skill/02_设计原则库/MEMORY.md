@@ -1,0 +1,140 @@
+# 原则库索引（生日会相关）
+
+> 项目实战中沉淀的设计与工程原则索引（共136条）。其中通用设计/工程规律可直接迁移至同类平面、印前与Remotion视频项目，带具体作品名的条目保留作为真实上下文案例参考。
+
+- [reply-language-chinese](reply-language-chinese.md) — 用户屏幕上看得到的字一律中文（含进度短句、收尾框、按钮）；只有思考和工具调用可英文（已提醒五次；压缩续接后最容易忘）
+- [call-works-by-title](call-works-by-title.md) — 单品用作品名称呼，如《MinecraftDa's travel》，不说「单品作者DMC单品」（10-26）
+- [file-links-full-path](file-links-full-path.md) — 给用户的路径/链接一律写绝对路径（app从 <工作区目录> 解析，不跟工作目录变），要看的视频图片直接SendUserFile（10-25）
+- [leaf-shapes-use-sparingly](leaf-shapes-use-sparingly.md) — 叶形遮罩/叶形转场/叶子造型慎用：叶子我画不好，优先换几何或实物轮廓（10-25）
+- [drawing-needs-references](drawing-needs-references.md) — 画图规矩：必有参考；先定点再拟合线；藏点放到上层里面；头发逐缕；节点逐个手工定、核验以放大看为主而不是只看数值；生图提示词用截图
+- [follow-one-real-ui-literally](follow-one-real-ui-literally.md) — 照真实界面/实物做意象：选用户点名的最常见版本把版式照搬齐，别把几种参考揉成松散混合体（选座图10-23）
+- [no-scannable-codes-in-video](no-scannable-codes-in-video.md) — 正片画面一个二维码都不放（10-25起引导段也不放，改写会场地址/看动态），票面只用条形码和数字；票面少小字
+- [nahida-entry-wording-no-links](nahida-entry-wording-no-links.md) — 线上入口不写链接/网址：写「前往「纳西妲相关收集站」账号主页查看入口」（实为抖音置顶视频、B站置顶动态，不写出来）（10-26）
+- [bold-design-no-handholding](bold-design-no-handholding.md) — 手书设计要大胆：不预设"观众看不懂"、不加解释性标签；趣味点做成彩蛋；动感和贴节奏优先
+- [rough-or-refined-never-between](rough-or-refined-never-between.md) — 素材要么真精致、要么够糙够简单；"想精致没做到"的中间态最糟；做不好的东西用构图/剪影/换形态绕开
+- [nahida-birthday-drafts-workspace](nahida-birthday-drafts-workspace.md) — 我做生日会稿件的工作区(<工作区目录>/纳西妲生日会稿件)、杯套第一稿(行李牌点子)状态与待确认项、弧形件画法、用户允许我创新而非照搬
+- [affinity-mcp-access](affinity-mcp-access.md) — 从Claude Code连Affinity 3.3自带MCP：借Codex桥接、必须用 [::1]:6767、11个工具和导出接口、与Codex共用前先查冲突/只开副本
+- [no-deep-green-printing](no-deep-green-printing.md) — 生日会印刷品不做深绿色大面积印刷（容易翻车、难和厂商沟通）；已有稿件里哪些踩到
+- [nahida-birthday-aigc-policy](nahida-birthday-aigc-policy.md) — 生日会稿件制作规则：人物只用画师原画；10-22起Codex生成的扁平透明底装饰素材可直接用（要登记备注）；用脚本或HTML出稿不用Affinity；本机出稿工具
+- [nahida-birthday-graphic-design](nahida-birthday-graphic-design.md) — 「旅叶知微」第四届纳西妲生日会平面美术(真实活动10/24线下、10/27线上)：以素材库为唯一可信来源、库外新稿位置/视觉体系/Codex资料总库漏项且混入AI实验品不可当成品目录/开工前先确认归属和规格
+- [design-richness-through-layering](design-richness-through-layering.md) — 平面稿加丰富度靠层次/疏密/呼吸感/层级/半透明，不靠撒细碎小元素（信封套组1的反馈）；10-27日常纪念卡"太花太乱"：先分四层、背景只用同色暗纹、信息收成图例、字体按用途分工
+- [print-no-frosted-glass](print-no-frosted-glass.md) — 扁平风格的印刷件不用毛玻璃/背景模糊（2026-10-11更正：只管扁平那批，插画海报光效能用），半透明用平涂 + 细线勾边（K.vellum）
+- [nahida-birthday-venue-exploration](nahida-birthday-venue-exploration.md) — 九类物料探索大任务（易拉宝/手幅/签名墙/合影板/花墙/明信片/拍立得/长图/倒计时）：用户原话、线下主视觉是哪张、默认假设、进度
+- [nahida-birthday-parallel-tracks](nahida-birthday-parallel-tracks.md) — 生日会稿件由fork出的多个会话并行：四条线分工/文件归属/只追加的进度和留言文件/共用代码只有线A能改
+- [minimal-design-small-tricks](minimal-design-small-tricks.md) — 极简稿也要带一个小技巧避免单调（点阵外两圈逐圈降透明度50%/80%），可多给几种小创意备选
+- [nahida-envelope-postal-standard](nahida-envelope-postal-standard.md) — 生日会信封要能平邮：须符合GB/T 1416-2021（现稿162×114是国际规格、整面图案都不合），要点和分区图在 信封信纸/国标调查/
+- [nahida-birthday-user-reference-designs](nahida-birthday-user-reference-designs.md) — 用户自己重做的成品（门票/手幅/集章卡/工作证/易拉宝）是现在的基准：位置、三档绿和骨架、插画件做法、ERT等命名
+- [nahida-halftone-promo-style](nahida-halftone-promo-style.md) — 带插画的印刷件照用户的主视觉宣发图做：半调网点背景加蝴蝶、把允许区域用满；先翻素材库；字标旁不加小枝叶
+- [nahida-illustration-pieces-immersive](nahida-illustration-pieces-immersive.md) — 用了插画的件照用户插画件做：无框、插画铺满、沉浸感，不塞进证件骨架；海报只围绕插画做主视觉；做完先和参考并排看
+- [nahida-postcard-postal-standard](nahida-postcard-postal-standard.md) — 明信片没有国标，是行业标准YZ/T 0190-2023：标准里的正面是地址面，各区位置尺寸；图案面几乎不限；规格148×100（A6的148×105不合）
+- [nahida-birthday-handbook-and-site](nahida-birthday-handbook-and-site.md) — 生日会视觉手册（76页重排版已在素材库）和素材浏览网站（已在素材库00素材浏览）：用户的原则（少小字、少硬约束、不脑补约束）、手册版式做法和PDF色差的坑、网站做法和检查方法、Codex被归档的那一版；10-27用户：手册做得有点失败，不作依据
+- [nahida-wordmark-use-sparingly](nahida-wordmark-use-sparingly.md) — 「旅叶知微」手写字标别到处放；写活动名用阿里妈妈方圆体Bold最圆直接排
+- [nahida-agent-project-folder](nahida-agent-project-folder.md) — 素材库08Agent辅助工程：主会话几件稿子的导出图/脚本/素材的整理副本，排法、脚本怎么改的、同一件有两份脚本要对齐
+- [svg-files-must-be-valid-xml](svg-files-must-be-valid-xml.md) — 交付 .svg前按XML解析一遍；含妲猫猫的SVG曾因没声明xmlns:affinity全是坏的（用户看到的是缩略图坏了），kit已修、有修复工具
+- [browser-pane-is-shared-keep-server-running](browser-pane-is-shared-keep-server-running.md) — 浏览器面板和用户共用：检查完网页别顺手停预览服务器，否则他那边懒加载的图全变破图；先确认他看的是哪里再修
+- [nahida-online-notice-covers](nahida-online-notice-covers.md) — 生日会线上通知类封面（3:4）：排版可以和原系列不同、可取用的底板和上海天际线、上海主会场和票档资料出处
+- [layout-density-rhythm](layout-density-rhythm.md) — 排版疏密：内容上下铺开成几组、组内紧组间松、边距相当；先量用户同类成品的纵向比例再排（附量出的数）
+- [folded-piece-size-is-the-flat-sheet](folded-piece-size-is-the-flat-sheet.md) — 对折件用户报的尺寸是展开的整张不是单面；开工前把展开和对折后两个尺寸都说出来确认
+- [layout-follows-meaning](layout-follows-meaning.md) — 排版先排语义：图和它的名字一组、因果一组，间距跟着关系走；用户的补救办法有前提，版式变了不能照搬
+- [nahida-cafe-plus-package-specs](nahida-cafe-plus-package-specs.md) — 十城生咖PLUS套餐厂家素材要求（六样的尺寸/CMYK/格式，杯套交PSD）、原PSD的位置和参数、和现有成品的核对结果
+- [codex-assets-clean-levels](codex-assets-clean-levels.md) — Codex扁平素材用前先过tools/clean_flat.py色阶清理去脏纹理（10-26）
+- [codex-image-reference-prompting](codex-image-reference-prompting.md) — 让Codex出海报整体参考：防繁复的提示词写法（占位版式、指定标准图、数量上限、禁止项）、出来先和标准并排比再用；小字和位图元素的口径
+- [layout-defects-audit-globally](layout-defects-audit-globally.md) — 用户指出一处排版毛病（字超框、贴边）要按这一类全局排查、找原因再修；先量字再定容器、逐件登记自动检查的工具在哪；拼贴元素要贴主题、相邻两面别重复、主体别偏、四周别空
+- [nahida-out-of-frame-layering](nahida-out-of-frame-layering.md) — 人物出框的正规做法（手和头发出框、下半身和披帛留在窗里）、用户的出框源文件、备好的双手蒙版和头发多边形、右手缺指尖和窗边接缝两个坑
+- [nahida-venue-vendor-batch](nahida-venue-vendor-batch.md) — 三个会场另找厂商印的那批物料：整理文件夹和RGB/CMYK/刀线结构、手环A/B/C、蛋糕插加款的做法、定制表情包可以用、妲猫猫描边的坑
+- [nahida-coser-attendance-posters](nahida-coser-attendance-posters.md) — Coser「出席确认」宣发图系列（九位 + 合集 + 签售/A3印刷版）：Coser当主角要大胆；抠图、调色、打光、超分的脚本和每位的坑都在文件里
+- [nahida-dacat-half-body](nahida-dacat-half-body.md) — 妲猫猫不能水平翻转（发饰）；不建议全身用（10-22正片又踩过），露上半身到手肘，或换托脸/抱心心表情包、圆形徽章猫猫；系列图随机换差分（不用「手机」）
+- [nahida-guest-onstage-loop](nahida-guest-onstage-loop.md) — 上海10.27「嘉宾登场」横版循环（特邀Coser、Coser C 16:9）：登台时播放不是出席确认；工程/静帧v1/Coser C用亲修版像素；Haiku初稿已归档
+- [coser-poster-half-body-not-full](coser-poster-half-body-not-full.md) — 真人Coser海报：原片是全身也裁成半身，人物要大、脸看得清，手臂可以伸出版面；看镜头的脸放正中、看向一侧才偏；背后的大字可以被挡，别为避让缩小挪开
+- [codex-matting-grey-background](codex-matting-grey-background.md) — 真人照片抠图：先粗抠放灰底，让Codex只清边，取透明度套回原片；直接给原片它会重画人；用户提过的工具先试
+- [try-alternatives-fast-dont-overpolish](try-alternatives-fast-dont-overpolish.md) — 有几张候选素材时每张快速出一版给用户挑，不在一张上反复打磨；系列件一两轮出图
+- [nahida-q-dacat-round-asset](nahida-q-dacat-round-asset.md) — 用户自己画的Q版妲猫猫圆形素材（蛋糕/杯垫/吧唧/小无料）：文件位置、和旧差分配色不同、他已定的事、我给过的加无料建议
+- [nahida-bili-ticket-covers](nahida-bili-ticket-covers.md) — B站售票页封面（上海场）：用户说的"海报"=生咖海报1（带相框）；不带手写字的大屏导出在下载文件夹；封面上只要一组小字「纳西妲生日会 · 线下庆典」、1:1无框
+- [nahida-dreamery-banner](nahida-dreamery-banner.md) — 合作售票平台小程序banner（1100×220，主图特邀Coser，主办选B第三版）：字数上限、make_banner.py；还没确认卖哪种票
+- [nahida-online-programme-longimage](nahida-online-programme-longimage.md) — 线上节目单长图 + 9:16套图（10-26已交付，航班屏）：内容照开场前时刻表、按车次分章；20:00开演；9:16套图封面要能裁成3:4（小红书缩略图，只管封面）
+- [nahida-mall-hanging-banners](nahida-mall-hanging-banners.md) — 商场吊旗1.2×8 m和双挂布1.2×3 m：需求、画师署名、排法和脚本、第七款 画师E「镜框」（素材=用户给的截图本身，有路径先打开）
+- [figure-placement-visual-centering](figure-placement-visual-centering.md) — 摆插画人物要视觉居中（视线前留空、手持物算分量；Coser图量露出部分的面积重心，别只对脸），脸位置放大细网格量准，系列件大小统一量法并和用户成品并排比
+- [vendor-zip-gbk-jpeg](vendor-zip-gbk-jpeg.md) — 给国内印刷厂商发文件：zip中文名按GBK写（macOS自带压缩会乱码）、图给JPEG（手环厂商说PNG打不开）；不按30 MiB拆包（用户10-19、10-22两次说删掉）；写法和核对方法
+- [nahida-shanghai-yitu-longimage](nahida-shanghai-yitu-longimage.md) — 上海10.24一图流长图（已验收）+ 北京版和北京套图：脚本、主办改过的内容、切图法出处、图标用MingCute
+- [nahida-hangzhou-yitu-longimage](nahida-hangzhou-yitu-longimage.md) — 杭州分会场一图流（10-21第一版）：活动只24日、25日只开放美陈打卡、扭蛋机奖池、DIY吧唧、摄影课堂；脚本位置；还缺小程序码和吧唧图
+- [nahida-shanghai-1027-yitu](nahida-shanghai-1027-yitu.md) — 上海10.27江桥万达一图流（10-21已交付不含码版）：头图换特邀Coser、新票档（互动票60 / 互动贤者117 / 贤者57兑换票）、票在B站卖、没有Coser C；等主办答的问题
+- [nahida-guangzhou-yitu](nahida-guangzhou-yitu.md) — 广州一图流（10-22开工）：信息出处；10.25的说法和后加场次口径冲突待问
+- [nahida-added-sessions-rules](nahida-added-sessions-rules.md) — 后加三场（广州10.25、上海10.25/10.27）统一口径：时间、票、渠道写「看置顶评论」、无扭蛋机、场地和Coser安排
+- [nahida-added-sessions-yitu](nahida-added-sessions-yitu.md) — 后加场次一图流（上海25+27合成「上海2527」）：make_yitu_added.py / _sets.py、交付包三场10-23版（三位Coser块去掉大名字重排；big_name只能靠左用）、rail_fix、集章无料简略、购票看置顶评论
+- [fangyuan-middle-dot-no-spaces](fangyuan-middle-dot-no-spaces.md) — 阿里妈妈方圆体排字时「·」前后不加空格（自带留白大）；哪些脚本已改
+- [nahida-hangzhou-tv-surround](nahida-hangzhou-tv-surround.md) — 杭州分会场电视机包边（4块拼3.3×2.2 m）已交付：脚本/交付包位置、定稿画面、四轮被否原因
+- [offline-multi-board-pieces](offline-multi-board-pieces.md) — 线下拼板件：美观第一不排信息、整套当一张画、防拼缝错位、素材按用途重做（平底城市）、大色块别放空心细字
+- [nahida-paliqube-photo-frames](nahida-paliqube-photo-frames.md) — 合作自拍机品牌人生四格相框 + 广告屏：已交付（含长卷风版10-22）；大屏不能有相框、用白厄式纯插画；接着做先读工作区 进度与计划.md
+- [nahida-paliqube-online-promo](nahida-paliqube-online-promo.md) — 联名相框上新线上长图+9:16切图（10-28第二版已打包交付，竖条田字都有）：组委会口径=妲站×合作自拍机/不写价格/不出现微信；`检查`、`pack_pai.py`
+- [fangyuan-sheng-looks-like-zhu](fangyuan-sheng-looks-like-zhu.md) — 方圆体「生」首笔是左上一小竖：用户10-20定为字体特色、不用在意，照常用原字形；改字体文件违反授权，别再做ShengFix
+- [nahida-douyin-call-longimage](nahida-douyin-call-longimage.md) — 抖音创作征集活动长图（10-19第一版）：脚本/模块、封面林中回眸、空调毯=林中抬头、「生」用修正字形
+- [annotated-output-backup-before-rerender](annotated-output-backup-before-rerender.md) — 用户在输出图上写红字批注：重新出图前先备份，否则同名覆盖
+- [longimage-content-principles](longimage-content-principles.md) — 活动长图/图文海报的内容与排版标准：前言不做模块、禁止只重复信息的小字、重点放具体内容、层级靠大小底色
+- [svg-borders-single-curve](svg-borders-single-curve.md) — SVG边框/细线画成一根完整曲线加描边，不要两条轮廓夹色带；细线整根画长再用形状裁
+- [long-renders-hog-the-computer](long-renders-hog-the-computer.md) — 长渲染占满用户电脑：开渲前说时长、先渲短测试段、说暂停就立刻停并确认无残留进程
+- [no-full-renders-until-approved](no-full-renders-until-approved.md) — 迭代时只渲正在调的那段（静帧 / --frames），整段小样等用户说可以；10-26又提醒：先静帧确认再渲低清送审；小样只渲改动处几小段（没改的不渲、重复出现的只渲一次、修小毛病出静帧就行）；10-27补：赶工期的第一版直出整段有时反而帮用户心里有底；停渲染只杀自己的进程树
+- [preview-renders-lowres-until-accepted](preview-renders-lowres-until-accepted.md) — 正片包装 / 开场前动画迭代期只渲低清（--scale=.5），全部验收之后再渲高清
+- [nahida-birthday-main-video](nahida-birthday-main-video.md) — 正片包装独立分支（10-25截止/10-27首播）：正片结构；10-23总导演选定v4须弥·梦境层叠（v2/v3留档）；素材总览图；封面收集子会话；工程位置
+- [nahida-paper-stamp-side-session](nahida-paper-stamp-side-session.md) — 正片「纸与章」子会话：10-25 16:45已停工交接给协调会话（交接_paper.md）；送审用V5报幕卡 / W5收卡；1080查字工具src/v3x/paper/audit/；T、K系列留档
+- [video-style-must-be-animatable-flat](video-style-must-be-animatable-flat.md) — 正片包装风格要有米哈游出处、按做得出的素材和动效选（扁平二维）；写实桌面/摊开的书/纸雕书已否（10-22）
+- [nahida-video-font-fangyuan-bold-round](nahida-video-font-fangyuan-bold-round.md) — 最新字体要求：主要字体一律方圆体Bold Round（wght 700/BEVL 100），艺术字可别的；不看早期视觉手册（10-22）；10-23关注引导海报也要求"所有字"都用它
+- [nahida-video-codex-flat-assets-allowed](nahida-video-codex-flat-assets-allowed.md) — 正片包装10-22起可直接用Codex生成的透明底扁平（SVG风格）素材，每张留备注
+- [nahida-offline-venues-list](nahida-offline-venues-list.md) — 生日会线下地点总表：北京两处（生咖+痛楼）、上海两处（百脑汇+江桥万达）、杭州、广州、十城生咖；地址时间出处和未确认项
+- [share-the-mac-resources](share-the-mac-resources.md) — 用户边用电脑边让我干活：computer use用完即释放、不需要别申请；重活nice + 限线程（M1 Pro 16GB，内存更紧）
+- [unattended-runs-permission-prompts](unattended-runs-permission-prompts.md) — 无人值守长跑：权限弹窗没人点会卡死（10-21夜卡8小时），开跑前一次申请完；10-27起长程工作有Codex会话在旁盯弹窗
+- [nahida-changsha-big-screens](nahida-changsha-big-screens.md) — 长沙线下大屏（平面+动效）：开头写着当前状态/接下来（v5待核对打包；六城规格表 + 换城市开关set_city；南京24日17:30霸屏最急）；交付v4/v5、分比例手排、撕邮票物理模拟、引擎和播放器的坑
+- [city-landmark-kit](city-landmark-kit.md) — 大屏B城市定制地标（22城已做完）：Codex实景剪影→矢量→浅色；不用每次验收、预览只出低清；做法.md / landmark_kit.py
+- [multi-size-needs-a-system](multi-size-needs-a-system.md) — 多尺寸物料先做通用适配规则/引擎，不逐块设计；学参考的语法，不被自己以前的成品束缚
+- [codex-layer-split-for-animation](codex-layer-split-for-animation.md) — 插画拆动效分层：Codex一件一调+SIFT对回+从前往后剥原画；眉毛单拆（透眉）；摆动幅度给大
+- [big-screen-impact-figure-dominant](big-screen-impact-figure-dominant.md) — 大屏要饱满有冲击力：立绘主体占比够、字压在饱和色面上做大、少留白；芙宁娜只学细节不学留白
+- [print-cut-tolerance-conservative](print-cut-tolerance-conservative.md) — 拍照机相纸裁切 / 偏移要保守：不按一份打样平移，两边对称留安全距离（中裁线 ≥ 3 mm），过线的东西渐隐、不放平行纸边的细框
+- [nahida-video-motion-principles](nahida-video-motion-principles.md) — 正片动效原则（用户10-22/10-25）：不做PPT式逐个出现、约2秒就位；冲击用涟漪；会变形的东西按物理逐帧算；顶部守120；镜头=纳西妲/观众
+- [nahida-video-present-without-webpages](nahida-video-present-without-webpages.md) — 正片包装10-23起不再做网页，直接发视频 / 图片 / md文档；要浏览一批东西就建按片序编号的替身审片文件夹 + 清单；10-24全部版本按物料并排的「同类对照」文件夹和脚本
+- [nahida-video-main-folder](nahida-video-main-folder.md) — 正片新主文件夹 <工作区目录>/旅叶知微_正片/：验收=进主文件夹（起步为0）、01_片序.json唯一来源、_工具/状态.py submit/accept；10-25起主要修改由我统一做；10-26起成片以20_成片 为准，验收的放进去
+- [nahida-video-round7-status](nahida-video-round7-status.md) — 正片第七–十轮进度：第十轮17段已送审；60等宣传图原文件、61交片尾会话；锚点抖动真因在svg/WaypointV2
+- [nahida-v3-extension-sideline](nahida-v3-extension-sideline.md) — 正片v3延伸支线：10-24起「旅行包装」成为正片包装主线；10-24晚改成我们直接做完整正片（10-25晚交整片），主线 北京→重庆→上海→成都→安徽，单品我们排序送审；原件在02_资料/原始素材/
+- [video-cards-need-space-layers](video-cards-need-space-layers.md) — 正片报幕卡/换站别平铺在满屏纹理上：一张纸在一个空间里（远中近+视差+对比预算），学B空间的层级不搬素材；票面按用户成品8条自查（10-24学习笔记在 旅行包装/学习/）
+- [visual-focus-over-info-size](visual-focus-over-info-size.md) — 信息可以放小，重在层级和视觉重心；别为醒目把场景挤变形（07报站屏10-25）
+- [nahida-video-review-global-rules](nahida-video-review-global-rules.md) — 正片10-25晚逐段看片定的通用规矩（后面不再赘述）：长曲线不用短线、换场靠镜头、真名、意象相关、不抢节目名、运动符合物理、手机上要精简等
+- [nahida-credits-structure](nahida-credits-structure.md) — 正片片尾名单（61/62归片尾会话，名单10-26已冻结）：按组列宏观工作、同一人一个ID、以组委会自填表为准；送审先出静帧
+- [credits-full-nicknames-no-invented-roles](credits-full-nicknames-no-invented-roles.md) — 名单写完整昵称（作者→作者，先搜记忆找全称）；分工只写主创给的，不替人编（妲站「发起」被否）（11-03）
+- [pixel-fonts-for-dot-matrix](pixel-fonts-for-dot-matrix.md) — 点阵屏用本机像素字体点对点（Fusion Pixel 8/10/12px简中、Ndot 55），别把普通字体栅格化；字体不在public/ 要随交接拷走
+- [flap-wall-no-faces](flap-wall-no-faces.md) — 翻牌墙不拼动物/角色的脸和身体（10-23猫脸被否），用字、数字、物件、几何和动效
+- [nahida-preshow-sound](nahida-preshow-sound.md) — 开场前翻牌墙音效（事件表→真翻牌录音、A/B两版、改画面后两步重做）+ 备用轻音乐（纳西妲曲谱、合成乐器、无缝循环、同人非商用）；10-26风声改顺、车站底W01 -20 LU；之后整块归开场前会话，主会话不再动
+- [nahida-preshow-round7](nahida-preshow-round7.md) — 开场前第七轮（10-26夜）用户定的方向：前情提要、一站一页时刻表、公式墙、名单靠左两人一排、以及屏幕前的你、结尾渐黑（605.5秒）；不渲也能看画面的dump法
+- [nahida-guest-voice-segments](nahida-guest-voice-segments.md) — 正片嘉宾口播段（预热后、夙愿前）：G1-Guests三位语音（特邀配音嘉宾→特邀Coser→特邀演唱嘉宾，5662帧）10-26交主会话渲染；平面版、单色路网被深绿带挡住、粉丝量胶囊、离线转写工具
+- [nahida-follow-ad-poster](nahida-follow-ad-poster.md) — 线下关注引导广告海报（10-23开工）：五块内容、三种风格第一版（色带/插画头图/旅行票据）+ 第二轮融合版D、E（妲文占1/3，等头像和封面）、make_follow.py、哪些是占位、等用户补的信息
+- [nahida-venue-carousel-screens](nahida-venue-carousel-screens.md) — 会场现场屏幕轮播广告（16:9、40秒四屏，10-23正式版已交）：Remotion工程、出静帧/小样命令、转场和HUD、截图和商品图整张原样用、周边合作店铺钥匙扣和海报占位不同
+- [nahida-venue-standby-loop](nahida-venue-standby-loop.md) — 会场待机轮播（6场次，120秒一轮：欢迎页/四叶印转场/动态主视觉/动态大屏/五屏信息/抬头沉浸）：10-24六场次正式版已交（交付_会场待机轮播/ + zip）；10-24通用版carousel-generic也已交（单独zip）
+- [nahida-huashen-loop](nahida-huashen-loop.md) — 直播后轮播：花神诞祭版7:31已交渲染；五块版afterlive 10-26晚妲文素材已换上、选读两页+开头按阅读速度弹簧滚动（不高亮）、10-26夜去掉会场宣传片和入口屏、花神诞祭留着、加角落弹窗、不写「前往…」一轮512秒（必须4秒整数倍，否则循环接缝主视觉跳），音轨两份WAV已放进直播版文件夹；10-27交主会话渲染（我不负责渲染），交接在 输出/直播后轮播/交接_给正片主会话.md，改了要更新它并通知
+- [chrome-subpixel-snapping-rules](chrome-subpixel-snapping-rules.md) — 慢动画抖动根因：left/top吸整像素、transform不吸；文字竖向动只能画字形路径；抖动检查工具在06_总装/抖动检查/工具（10-26）
+- [motion-smoothness-frame-by-frame](motion-smoothness-frame-by-frame.md) — 动画不自然时先每秒15帧拆出跳变/停顿/长尾巴，再改成引擎里物理逐帧算（弹簧 + 埃尔米特一阶连续），画曲线检查后再渲
+- [animation-occlusion-audit](animation-occlusion-audit.md) — 动画屏幕层（字幕/标题/气泡）和场景层（道具、镜头推拉）互相遮挡要按每秒5帧联络表专门查；四种常见情况和改法，文字切换用接力不用交叉淡化（10-27）
+- [external-inquiry-minimal](external-inquiry-minimal.md) — 替用户写对外询问只问必需项（分辨率、时长、交稿时间），声音/交付方式不问
+- [nahida-zhanbao-and-map](nahida-zhanbao-and-map.md) — 大屏解锁战报 + 全国活动地图：make_v4.py三张；10-24扬州可能上不了 → YZ_ON=False出9城16块版（占位卡），含扬州旧包保留；打包用pack_vendor.pack()
+- [minimal-fix-partial-rerender](minimal-fix-partial-rerender.md) — 修成片毛病只做最小改动、别借机改已验收的样式；只重渲受影响帧段再接回（splice.sh）；已交付的先目检没问题就不渲（10-24）
+- [resize-by-export-not-relayout](resize-by-export-not-relayout.md) — 多尺寸适配：同比例只改导出分辨率、已验收组件整组等比缩放、缩放后原尺寸逐屏查字（用户Affinity改导出分辨率的类比）
+- [local-toolchain-gotchas](local-toolchain-gotchas.md) — 本机ffmpeg没 -vsync/drawtext、拼审片用concat滤镜重置时间戳（分离器会拼错时长）、zsh不拆变量里的命令（用函数）、Remotion静帧只打一次包（反复打包曾写满磁盘）
+- [city-night-scene-recipe](city-night-scene-recipe.md) — 城市长卷夜景要重点打磨：远中近三档、天边亮带、月光边、每屏一个暖焦点、倒影用拉长色带（10-25晚起不用短线）、漏底检查（10-25）
+- [cross-session-message-rate-limit](cross-session-message-rate-limit.md) — 给别的会话发消息每轮约10条上限，多城通知要合并或写共享笔记
+- [route-maps-abstract-t4-grammar](route-maps-abstract-t4-grammar.md) — 航道图/路线图好看优先、照T4语法；有真实数据（海岸、卫星图）就程序化描摹再风格化，胶囊这类手工形状会被说草率（10-26）
+- [remotion-1080-render-settings](remotion-1080-render-settings.md) — 正片1080p60全片实测65分钟：包装段 --gl=angle、开场前用默认、两进程×4；render_full_1080.py；夙愿提示条MV-2已修；交付规格4K60 + 1080p30（10-26）
+- [freeze-assembly-code-during-final-render](freeze-assembly-code-during-final-render.md) — 终渲/转码期间冻结build_rough的make_video/ENC/签名和片序，一改中间文件全失效（10-26撞过一次）；10-26夜用户定统一电视范围，已显式out_range=tv（不再交给自动转）
+- [nahida-final-render-dual-machine](nahida-final-render-dual-machine.md) — 正片终渲10-26：两版成片在06_总装/终版_1080p60；双机分工和坑（方圆体STAT坏记录、导出前冻结build_rough）；23:15台式机线收尾、改为全部Mac渲（须知在主会话共享笔记）
+- [nahida-video-pending-deliveries-1026](nahida-video-pending-deliveries-1026.md) — 正片10-26傍晚已交付（保守版进20_成片）；细节核验交detail-check会话、B站投稿版已出、抖音小红书待定、直播版等规格、轮播改方向、缓存待清
+- [background-cut-check-every-frame](background-cut-check-every-frame.md) — 背景截断（图层画到头的竖边）要逐帧查，包括卡移开后才露出的部分；黄山长卷下面几层只画半卷（10-26用户指出）
+- [nahida-bili-live-banner](nahida-bili-live-banner.md) — B站直播banner：首页四尺寸（10-26已交）+ 直播分区1920×350/960×300（10-27，<300KB、截图量出的遮挡、妲站标当昵称、不写房间号）；网点主视觉版、胶囊只放「2026·第四届」
+- [render-cache-cleanup-preauthorized](render-cache-cleanup-preauthorized.md) — 正片渲染缓存/中间文件要清就直接清（10-26用户），成片和主文件夹不碰
+- [render-outputs-concat-ready-no-pitfalls](render-outputs-concat-ready-no-pitfalls.md) — 用户原则「以后尽可能不要再踩坑」「渲出来尽量能直接拼」：总装已统一电视范围＋拼前核对编码头；Remotion直出直接拼还差色度位置标记（演出后做）
+- [final-render-session-retired](final-render-session-retired.md) — 用户10-26夜：「不要再使用最终渲染（废弃）这个会话了」，正片渲染/总装/换版主会话自己在Mac上做（截止10-27中午12:00）
+- [cover-one-visual-language-thumbnail](cover-one-visual-language-thumbnail.md) — 整活封面也要一套视觉语言（字体/配色/贴纸处理统一，梗别各用各的风格）；主要内容按小预览图大小定字号（10-27）
+- [online-graphics-use-recent-styles](online-graphics-use-recent-styles.md) — 线上宣发/通知图别用旧公告封面样式，照最近的Coser出席确认或节目单那套做（可import make_coser复用）；多看参考、素材去附近会话找（10-27）
+- [nahida-letters-progress-bar](nahida-letters-progress-bar.md) — 叶间来信整合视频（主办统筹）带进度条全片：10-31已交（B航空信封 + 开头定格1秒标题，章节 +1秒）；11-03抖音版改成无角标无落版、只接共创名单，工作区 线上_叶间来信进度条/
+- [ask-user-concise](ask-user-concise.md) — 问用户的问题尽量精简：少问、一句话、能默认就不问（10-31）
+- [video-design-spec-before-preview](video-design-spec-before-preview.md) — 做视频先写一页设计规范再送审：边距120、最小24号、只用Bold Round、不用短虚线、不压暗轮播、一组0.5秒就位（11-01汇报视频被说完成度低）
+- [macos-trackpad-gestures](macos-trackpad-gestures.md) — 可缩放的网页视图都要接macOS触控板：双指滑平移、捏合按指针缩放、Safari另接gesture事件（用户提过两次）
+- [video-cover-spec-from-user-covers](video-cover-spec-from-user-covers.md) — 视频封面先照用户04宣发图 的成品定规范：左上全称站标、大标题+「2026纳西妲生日会」胶囊、铺满有景深、网点和蝴蝶、不加口号（11-04叶间来信封面第一轮被说完成度低）
+- [group-recap-even-handed](group-recap-even-handed.md) — 回顾/群像物料要「端水」：不挑主角、每张照片一样分量；背景照片墙铺满不必给字让位（11-05）
+- [nahida-offline-recap-cover](nahida-offline-recap-cover.md) — 线下活动回顾视频封面（11-05定稿A1景深托字，五个比例已交 交付/）：素材=线下活动素材包30张、make_set.py
+- [nahida-station-color-system](nahida-station-color-system.md) — 色彩以用户的妲站视觉识别手册1.4为准（主绿 #84B403只点睛、辅助4 + 背景3、深橄榄是 #4A6402）；成品实测常用奶白/浅绿/主绿；金黄只点一点；色卡图在 色彩总览/（11-06）
+- [fewer-unnecessary-sentences](fewer-unnecessary-sentences.md) — 回复和图上文字都少写不必要的句子：结论+必要信息，不摊开解释、不复述图里已有的（11-06）
